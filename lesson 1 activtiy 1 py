@@ -1,0 +1,13 @@
+print("Hello, World!")
+print("This is Lesson 1, Activity 1.")
+print("Let's get started with Python programming!")
+print("Have fun coding!")
+
+print("Welcome to World of Programming!")
+print(4)
+print("Python is awesome!")
+print("Keywords are")
+import keyword
+print(keyword.kwlist)
+
+
